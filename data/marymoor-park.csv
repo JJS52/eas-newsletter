@@ -1,80 +1,98 @@
 #hotspot: Marymoor Park
-#period: Nov 25 - Dec 1, 2026
-#week: 202649
+#period: Dec 2 - Dec 8, 2026
+#week: 202650
 Species,Count
-"American Crow",470
-"European Starling",405
-"Pine Siskin",192
-"Canada Goose",158
-"Rock Pigeon (Feral Pigeon)",135
-"American Robin",113
-"American Coot",83
-"Mallard",81
-"Short-billed Gull",73
-"Song Sparrow",62
-"Gadwall",50
-"Dark-eyed Junco",43
-"Bufflehead",42
-"Golden-crowned Sparrow",30
-"Black-capped Chickadee",27
-"House Finch",24
-"Golden-crowned Kinglet",22
-"Pied-billed Grebe",22
-"Double-crested Cormorant",19
-"Spotted Towhee",18
-"Great Blue Heron",16
-"Northern Flicker",16
-"Ruby-crowned Kinglet",15
-"Bald Eagle",13
-"Red Crossbill",10
-"Red-winged Blackbird",10
-"Western Meadowlark",10
-"Cackling Goose",9
-"Common Merganser",9
-"Purple Finch",9
-"Steller's Jay",9
-"Belted Kingfisher",8
-"Chestnut-backed Chickadee",8
-"Downy Woodpecker",8
-"Fox Sparrow",8
-"Bewick's Wren",7
-"Glaucous-winged Gull",7
-"House Sparrow",7
-"Trumpeter Swan",7
-"Bushtit",6
-"Pacific Wren",6
-"American Goldfinch",5
-"Brewer's Blackbird",5
-"Brown Creeper",5
-"Pileated Woodpecker",5
-"Ring-necked Duck",5
-"White-crowned Sparrow",5
-"Brown Pelican",4
-"Common Goldeneye",4
-"Wood Duck",4
-"Great Blue Heron (Great Blue)",3
-"Hairy Woodpecker",3
-"Lincoln's Sparrow",3
-"Sharp-shinned Hawk",3
-"Virginia Rail",3
-"Wilson's Snipe",3
-"American Wigeon",2
+"American Crow",1527
+"Pine Siskin",991
+"European Starling",855
+"Short-billed Gull",435
+"American Robin",362
+"Rock Pigeon (Feral Pigeon)",250
+"Cackling Goose",244
+"gull sp.",222
+"Canada Goose",202
+"Double-crested Cormorant",168
+"Song Sparrow",156
+"Mallard",153
+"Golden-crowned Sparrow",144
+"Black-capped Chickadee",111
+"Dark-eyed Junco",97
+"Gadwall",93
+"Bufflehead",86
+"Spotted Towhee",75
+"Golden-crowned Kinglet",68
+"Great Blue Heron",61
+"Western Meadowlark",56
+"Bushtit",48
+"Northern Flicker",46
+"Dark-eyed Junco (Oregon)",44
+"House Finch",41
+"Northern Pintail",40
+"Pied-billed Grebe",40
+"Ruby-crowned Kinglet",37
+"Fox Sparrow",36
+"Glaucous-winged Gull",34
+"White-crowned Sparrow",34
+"Steller's Jay",30
+"Red-winged Blackbird",28
+"Common Goldeneye",27
+"Pacific Wren",24
+"Chestnut-backed Chickadee",23
+"Red-breasted Nuthatch",23
+"Common Merganser",21
+"Bald Eagle",20
+"Virginia Rail",19
+"Belted Kingfisher",18
+"Bewick's Wren",18
+"Downy Woodpecker",17
+"California Gull",15
+"Larus sp.",15
+"Ring-billed Gull",13
+"Brown Creeper",11
+"Northern Saw-whet Owl",11
+"Killdeer",9
+"Red-tailed Hawk",9
+"Great Blue Heron (Great Blue)",8
+"Trumpeter Swan",8
+"American Wigeon",7
+"Lincoln's Sparrow",7
+"American Goldfinch",6
+"Pileated Woodpecker",6
+"Cooper's Hawk",5
+"Spotted Towhee (oregonus Group)",5
+"Wood Duck",5
+"Barred Owl",4
+"Purple Finch",4
+"Ruddy Duck",4
+"Western x Glaucous-winged Gull (hybrid)",4
+"Wilson's Snipe",4
+"American Barn Owl",3
+"Hooded Merganser",3
+"Merlin",3
+"Purple Finch (Western)",3
+"American Herring Gull",2
 "Cedar Waxwing",2
-"Cooper's Hawk",2
-"Killdeer",2
-"Red-breasted Sapsucker",2
-"Red-tailed Hawk",2
+"Fox Sparrow (Sooty)",2
+"Great Horned Owl",2
+"Marsh Wren (paludicola Group)",2
 "Savannah Sparrow",2
+"Western/Glaucous-winged Gull",2
+"White-throated Sparrow",2
+"Yellow-rumped Warbler",2
 "American Pipit",1
 "Anna's Hummingbird",1
-"California Gull",1
-"Canvasback",1
-"Common Raven",1
-"falcon sp.",1
+"California Scrub-Jay",1
+"Dark-eyed Junco (cismontanus)",1
+"Green-winged Teal",1
+"Hairy Woodpecker",1
 "Hermit Thrush",1
-"Lesser Scaup",1
-"Marsh Wren (paludicola Group)",1
-"Merlin",1
-"Red-breasted Nuthatch",1
-"Ring-billed Gull",1
-"Yellow-rumped Warbler",1
+"House Sparrow",1
+"Mallard (Domestic type)",1
+"Northern Flicker (Red-shafted)",1
+"Northern Shrike",1
+"Orange-crowned Warbler",1
+"owl sp.",1
+"Sharp-shinned Hawk",1
+"Short-eared Owl",1
+"Song Sparrow (rufina Group)",1
+"Western Screech-Owl",1
